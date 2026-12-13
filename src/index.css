@@ -202,3 +202,23 @@ li{
   translate: 0 -50%;
   right: 5px;
 }
+@media (max-width: 900px){
+  .List{
+    flex-wrap: wrap;
+    gap: 1em;
+    width: 95%;
+  }
+  .List div{
+    flex: 1 1 100%;
+    flex-wrap: wrap;
+    gap: .5em;
+  }
+  .ProductsSection{
+    flex-wrap: wrap;
+    gap: 1em;
+  }
+  .ProductsType,
+  .Products{
+    flex: 1 1 100%;
+  }
+}
