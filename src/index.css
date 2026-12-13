@@ -46,6 +46,9 @@ html::-webkit-scrollbar{
     transform: translateX(-50%);
   }
 }
+.Carsol{
+  overflow: hidden;
+}
 .Carsol:hover .track{
   animation-play-state: paused;
 }
